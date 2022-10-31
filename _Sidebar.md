@@ -12,7 +12,7 @@
 * [📄 상품 상세 페이지](https://github.com/ad-earth/FE-client/wiki/detail)
 * [📄 상품 검색 페이지](https://github.com/ad-earth/FE-client/wiki/search)
 * [📄 장바구니 페이지](https://github.com/ad-earth/FE-client/wiki/cart)
-* [📄 결제 페이지/주문완료 페이지](https://github.com/ad-earth/FE-client/wiki/pay)
+* [📄 결제/주문 완료 페이지](https://github.com/ad-earth/FE-client/wiki/pay)
 * [📄 마이 페이지](https://github.com/ad-earth/FE-client/wiki/user)
 ## 📗 Ground Rule
 * [📖 Git Flow](https://github.com/ad-earth/FE-client/wiki/Git-Flow)
