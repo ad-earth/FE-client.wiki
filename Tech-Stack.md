@@ -6,7 +6,7 @@
 | react-intersection-observer | 9.4.0 | 무한 스크롤 | 다양한 레퍼런스 참고 가능 |
 | react-query | 3 | 서버 페칭 상태 관리 | 서버 상태 업데이트 용이 <br/> 동기적으로 서버 상태 관리가 가능 <br/> 로딩 성능 최적화 |
 | reduxjs/toolkit | 1.8.6 | 전역 상태 관리 | 전역으로 관리해야 할 데이터가 많아 안정적인 dev-tool이 필요 <br/> 디버깅이 용이 |
-| react-router-dom | 1.8.6 | 라우팅 |  |
+| react-router-dom | 1.8.6 | 라우팅 | 리액트 환경에서 동작할 수 있는 여러 종류의 라우터 컴포넌트 사용 가능 |
 | react-slick | 0.29.0 | carousel | 커스터마이징이 용이 <br/> 프로젝트 스코프를 고려해 빠른 시간 내에 구현할 수 있는 라이브러리 선정 |
 | react-spinners | 0.13.4 | 전역 로딩 처리기 | 쿼리 로딩과 페칭 상태일 때, 유저에게 알맞은 UI를 제공하기 위함 |
 | styled-components | 5.3.5 | 스타일 라이브러리 | 전역으로 관리하는 elements와 components가 많아 props 별 조건부 스타일링을 하기 위함 |
