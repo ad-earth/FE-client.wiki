@@ -13,7 +13,7 @@
 - **스타일 파일** : mui 및 모든 inline style 코드 `style.ts` 파일로 관리
 
 <br/>**🗂 파일구조 (구매자)**
-```Bash
+```bash
 ㄴ 📁 assets                           #이미지 
    ㄴ 📁 icons
    ㄴ 📁 logo
