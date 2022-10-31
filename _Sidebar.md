@@ -14,8 +14,8 @@
 * [📄 결제 페이지](https://github.com/ad-earth/FE-client/wiki/pay)
 * [📄 마이 페이지](https://github.com/ad-earth/FE-client/wiki/user)
 ## 📗 Ground Rule
-* [📖 Git Flow](https://github.com/ad-earth/FE-client/wiki/GitFlow)
-* [📖 Git Convention](https://github.com/ad-earth/FE-client/wiki/GitConvention)
-* [📖 Commit Message Prefix](https://github.com/ad-earth/FE-client/wiki/CommitMessagePrefix)
+* [📖 Git Flow](https://github.com/ad-earth/FE-client/wiki/Git-Flow)
+* [📖 Git Convention](https://github.com/ad-earth/FE-client/wiki/Git-Convention)
+* [📖 Commit Message Prefix](https://github.com/ad-earth/FE-client/wiki/Commit-Message-Prefix)
 * [📖 Convention](https://github.com/ad-earth/FE-client/wiki/Convention)
 ## 🚀 Troubleshooting
