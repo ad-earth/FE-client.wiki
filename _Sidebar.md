@@ -20,4 +20,11 @@
 * [📖 Commit Message Prefix](https://github.com/ad-earth/FE-client/wiki/Commit-Message-Prefix)
 * [📖 Convention](https://github.com/ad-earth/FE-client/wiki/Convention)
 ## 🚀 Troubleshooting
+* [💥 인덱스 DB](https://github.com/ad-earth/FE-client/wiki/Troubleshooting1)
+* [💥 헤더 렌더링 이슈](https://github.com/ad-earth/FE-client/wiki/Troubleshooting2)
+* [💥 커스텀 훅을 이용한 반복적인 코드 최소화](https://github.com/ad-earth/FE-client/wiki/Troubleshooting3)
+* [💥 전역 에러 처리](https://github.com/ad-earth/FE-client/wiki/Troubleshooting4)
+* [💥 마이페이지 무한스크롤 infiniteQuery](https://github.com/ad-earth/FE-client/wiki/Troubleshooting5)
+* [💥 1차 배포 테스트 후 api call 안됨 → git-action env 파일 연결 이슈](https://github.com/ad-earth/FE-client/wiki/Troubleshooting6)
+* [💥 ss → mui import(인라인 → 스타일 파일에서 선언)](https://github.com/ad-earth/FE-client/wiki/Troubleshooting7)
 ## [💭 회고록](https://github.com/ad-earth/FE-client/wiki/회고록)
