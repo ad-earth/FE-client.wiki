@@ -20,7 +20,7 @@
 * [📖 Commit Message Prefix](https://github.com/ad-earth/FE-client/wiki/Commit-Message-Prefix)
 * [📖 Convention](https://github.com/ad-earth/FE-client/wiki/Convention)
 ## 🚀 Troubleshooting
-* [💥 인덱스 DB](https://github.com/ad-earth/FE-client/wiki/Troubleshooting1)
+* [💥 IndexedDB 도입](https://github.com/ad-earth/FE-client/wiki/Troubleshooting1)
 * [💥 헤더 렌더링 이슈](https://github.com/ad-earth/FE-client/wiki/Troubleshooting2)
 * [💥 커스텀 훅을 이용한 반복적인 코드 최소화](https://github.com/ad-earth/FE-client/wiki/Troubleshooting3)
 * [💥 전역 에러 처리](https://github.com/ad-earth/FE-client/wiki/Troubleshooting4)
