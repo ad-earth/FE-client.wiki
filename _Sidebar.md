@@ -3,7 +3,7 @@
 ## [🛠 기술 스택 및 라이브러리](https://github.com/ad-earth/FE-client/wiki/Tech-Stack)
 ## [🧑‍🚀 유저 플로우 차트 | 서비스 정보구조](https://github.com/ad-earth/FE-client/wiki/Flow-Chart)
 ## [📚 API](https://documenter.getpostman.com/view/18707207/2s7Z7ZnZDy)
-## 💫 페이지 주요 기능
+## 💫 Key Feature
 * [📄 공통](https://github.com/ad-earth/FE-client/wiki/common)
 * [📄 회원가입 페이지](https://github.com/ad-earth/FE-client/wiki/sign-up)
 * [📄 로그인 페이지](https://github.com/ad-earth/FE-client/wiki/log-in)
