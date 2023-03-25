@@ -2,7 +2,7 @@
 # IndexedDB 선택 및 도입 배경
 
 ### IndexedDB?
-IndexedDB는 파일이나 블롭 등 많은 양의 구조화된 데이터를 클라이언트에 저장하기 위한 로우 레벨 API이다.(https://developer.mozilla.org/ko/docs/Web/API/IndexedDB_API) <br>
+[IndexedDB는 파일이나 블롭 등 많은 양의 구조화된 데이터를 클라이언트에 저장하기 위한 로우 레벨 API이다.](https://developer.mozilla.org/ko/docs/Web/API/IndexedDB_API) <br>
 
 다시 말해, IndexedDB는 브라우저가 제공하는 클라이언트 스토리지 중 **구조화된 다량의 데이터를 저장하는데 유용한 브라우저 저장소**이다. <br>
 IndexedDB는 **데이터를 자료형으로 저장**해 고성능으로 데이터를 탐색할 수 있으며 작업들은 모두 **비동기**로 이루어진다. 또한 IndexedDB는  **Transaction Database System**이므로 데이터의 변경은 모두 transaction 내에서 이루어지며 작업을 수행하는 도중 문제가 생겼을 시, 변경 사항을 폐기하고 이전의 데이터 상태로 돌아간다.
